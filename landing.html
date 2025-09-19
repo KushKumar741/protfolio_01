@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="landing.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">&#9776;</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Kush Kumar</span></h1>
+            <p>Front-End Developer | Web Designer | Tech Enthusiast</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>
+            “I am a dedicated web developer with expertise in HTML, CSS, and JavaScript.
+            I create clean, responsive, and user-friendly websites.
+            Passionate about problem-solving and learning new technologies.
+            Focused on delivering creative and impactful digital solutions.”.
+        </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>A responsive web calculator designed using HTML, CSS, and JavaScript.
+                    Features a user-friendly interface for quick calculations.
+                    Built to enhance core front-end development skills..</p>
+                <a href="https://github.com/KushKumar741/project.git">Click Here</a>
+            </div>
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>TO-DO LIST : A responsive web app built with HTML, CSS, and JavaScript that lets users add, mark, and
+                    delete tasks. Data is saved using Local Storage for persistence..</p>
+                <a href="https://github.com/KushKumar741/TO-DO-LIST.git">Click Here</a>
+            </div>
+            <div class="project-card">
+                <h3>Project 3</h3>
+                <p>TIC_TACk : A classic Tic-Tac-Toe game built using HTML, CSS & JavaScript. Players alternate marking
+                    “X” and “O” on a 3×3 grid; the game detects winners (rows, columns, diagonals), handles draw cases,
+                    and allows resetting. Responsive UI ensures smooth play across devices..</p>
+                <a href="https://github.com/KushKumar741/Tic_Tack.git">Click Here</a>
+            </div>
+        </div>
+
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p> Kush Kumar | Front-End Web Developer</p>
+    </footer>
+
+    <script src="landing.js"></script>
+</body>
+
+</html>
